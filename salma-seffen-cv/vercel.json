@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/salma-seffen-cv/index.html" },
+    { "source": "/(.*)", "destination": "/salma-seffen-cv/$1" }
+  ]
+}
